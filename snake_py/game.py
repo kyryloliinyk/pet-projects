@@ -7,7 +7,7 @@ fps = 5
 
 screen = pygame.display.set_mode((screen_x, screen_y))
 clock = pygame.time.Clock()
-background = pygame.image.load('snake_bg.png').convert()
+background = pygame.image.load('snake_py/snake_bg.png').convert()
 pygame.display.set_caption('Snake')
 
 SNAKE_SIZE = 15
